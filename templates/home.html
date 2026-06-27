@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+
+{% block title %}Agri-Smart - AI Plant Disease Detection{% endblock %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>🌱 {{ t('Smart Farming Starts Here') }}</h1>
+            <p>{{ t('AI-Powered Plant Disease Detection & Treatment Recommendations') }}</p>
+            <div class="hero-buttons">
+                <a href="/app" class="btn btn-primary">{{ t('Launch Detection App') }}</a>
+                <a href="/features" class="btn btn-secondary">{{ t('Learn More') }}</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Features -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">{{ t('Why Choose Agri-Smart?') }}</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>{{ t('AI-Powered Detection') }}</h3>
+                    <p>{{ t('Advanced machine learning model trained on 39+ plant disease classes with 95%+ accuracy.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>{{ t('Instant Results') }}</h3>
+                    <p>{{ t('Get disease predictions and treatment recommendations in seconds, not days.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>{{ t('Multi-Language Support') }}</h3>
+                    <p>{{ t('Available in English, Hindi, Kannada, Tamil, and Telugu for Indian farmers.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>{{ t('Weather Alerts') }}</h3>
+                    <p>{{ t('Real-time weather data and disease risk prediction based on climate conditions.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>{{ t('AI Chatbot') }}</h3>
+                    <p>{{ t('Ask agriculture questions and get expert advice from our AI assistant.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>{{ t('100% Free') }}</h3>
+                    <p>{{ t('No subscription fees or hidden charges. Completely free for all farmers.') }}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="about" style="background: linear-gradient(135deg, #f8f9fa 0%, #e8f5e9 100%);">
+        <div class="container">
+            <h2 class="section-title">{{ t('How It Works') }}</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>{{ t('Simple 3-Step Process') }}</h2>
+                    <p><strong>{{ t('Step 1: Upload') }}</strong> - {{ t('Take a photo of your affected leaf or plant part') }}</p>
+                    <p><strong>{{ t('Step 2: Analyze') }}</strong> - {{ t('Our AI analyzes the image and identifies the disease') }}</p>
+                    <p><strong>{{ t('Step 3: Treat') }}</strong> - {{ t('Get organic and chemical treatment recommendations + fertilizer advice') }}</p>
+                    <p style="margin-top: 20px; color: #2E7D32; font-weight: 600;">✅ {{ t('Works offline after initial setup') }}</p>
+                    <p style="color: #2E7D32; font-weight: 600;">✅ {{ t('No personal data collection') }}</p>
+                </div>
+                <div class="about-image">
+                    🔍
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">{{ t('Supported Diseases') }}</h2>
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                    <p style="color: #666; margin-bottom: 30px; font-size: 16px;">
+                    {{ t('Detects 39+ plant diseases across 14 different crops including:') }}
+                </p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px;">
+                    <div style="padding: 12px; background: #e8f5e9; border-radius: 8px; border-left: 3px solid #2E7D32;">🍎 Apple</div>
+                    <div style="padding: 12px; background: #e8f5e9; border-radius: 8px; border-left: 3px solid #2E7D32;">🍅 Tomato</div>
+                    <div style="padding: 12px; background: #e8f5e9; border-radius: 8px; border-left: 3px solid #2E7D32;">🌽 Corn</div>
+                    <div style="padding: 12px; background: #e8f5e9; border-radius: 8px; border-left: 3px solid #2E7D32;">🥔 Potato</div>
+                    <div style="padding: 12px; background: #e8f5e9; border-radius: 8px; border-left: 3px solid #2E7D32;">🍇 Grape</div>
+                    <div style="padding: 12px; background: #e8f5e9; border-radius: 8px; border-left: 3px solid #2E7D32;">🍑 Peach</div>
+                    <div style="padding: 12px; background: #e8f5e9; border-radius: 8px; border-left: 3px solid #2E7D32;">🌶️ Pepper</div>
+                    <div style="padding: 12px; background: #e8f5e9; border-radius: 8px; border-left: 3px solid #2E7D32;">🍓 Strawberry</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section style="background: linear-gradient(135deg, #2E7D32 0%, #1b5e20 100%); color: white; padding: 80px 20px; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 36px; margin-bottom: 20px;">{{ t('Ready to Protect Your Crops?') }}</h2>
+            <p style="font-size: 18px; margin-bottom: 30px; color: #A5D6A7;">{{ t('Join thousands of farmers already using Agri-Smart for better harvests') }}</p>
+            <a href="/app" class="btn" style="background: white; color: #2E7D32; padding: 15px 40px; font-size: 18px;">{{ t('Start Detecting Now →') }}</a>
+        </div>
+    </section>
+{% endblock %}

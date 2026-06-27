@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Agri-Smart{% endblock %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 50px 20px;">
+        <div class="container">
+            <h1>{{ t('Get in Touch') }}</h1>
+            <p>{{ t("Have questions or feedback? We'd love to hear from you") }}</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title">{{ t('Contact Us') }}</h2>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; max-width: 1000px; margin: 50px auto 0;">
+                <!-- Contact Form -->
+                <div>
+                    <h3 style="color: #2E7D32; margin-bottom: 20px;">{{ t('Send us a Message') }}</h3>
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">{{ t('Name') }}</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">{{ t('Email') }}</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">{{ t('Subject') }}</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">{{ t('Message') }}</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">{{ t('Send Message') }}</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div style="text-align: left;">
+                    <h3 style="color: #2E7D32; margin-bottom: 30px;">{{ t('Other Ways to Reach Us') }}</h3>
+                    
+                    <div style="background: #e8f5e9; padding: 20px; border-radius: 8px; margin-bottom: 20px; border-left: 4px solid #2E7D32;">
+                        <h4 style="color: #2E7D32; margin-bottom: 10px;">📧 Email</h4>
+                        <p style="color: #666;"><a href="mailto:support@agrismart.com" style="color: #2E7D32; text-decoration: none;">support@agrismart.com</a></p>
+                    </div>
+
+                    <div style="background: #e8f5e9; padding: 20px; border-radius: 8px; margin-bottom: 20px; border-left: 4px solid #2E7D32;">
+                        <h4 style="color: #2E7D32; margin-bottom: 10px;">📱 Phone</h4>
+                        <p style="color: #666;">+91-XXXX-XXXXX</p>
+                    </div>
+
+                    <div style="background: #e8f5e9; padding: 20px; border-radius: 8px; margin-bottom: 20px; border-left: 4px solid #2E7D32;">
+                        <h4 style="color: #2E7D32; margin-bottom: 10px;">📍 Location</h4>
+                        <p style="color: #666;">India</p>
+                    </div>
+
+                    <div style="background: #e8f5e9; padding: 20px; border-radius: 8px; border-left: 4px solid #2E7D32;">
+                        <h4 style="color: #2E7D32; margin-bottom: 10px;">🕐 Response Time</h4>
+                        <p style="color: #666;">We typically respond within 24 hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">{{ t('Frequently Asked Questions') }}</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="margin-bottom: 25px; padding: 20px; background: white; border-radius: 8px; border-left: 4px solid #2E7D32;">
+                    <h4 style="color: #2E7D32; margin-bottom: 10px;">{{ t('Is Agri-Smart really free?') }}</h4>
+                    <p style="color: #666;">{{ t('Yes! Agri-Smart is completely free to use. No subscriptions, no hidden charges.') }}</p>
+                </div>
+
+                <div style="margin-bottom: 25px; padding: 20px; background: white; border-radius: 8px; border-left: 4px solid #2E7D32;">
+                    <h4 style="color: #2E7D32; margin-bottom: 10px;">{{ t('What languages does it support?') }}</h4>
+                    <p style="color: #666;">{{ t('English, Hindi, Kannada, Tamil, and Telugu.') }}</p>
+                </div>
+
+                <div style="margin-bottom: 25px; padding: 20px; background: white; border-radius: 8px; border-left: 4px solid #2E7D32;">
+                    <h4 style="color: #2E7D32; margin-bottom: 10px;">{{ t('How accurate is the disease detection?') }}</h4>
+                    <p style="color: #666;">{{ t('Our model achieves 95%+ accuracy on test datasets. We recommend verifying results with experts for critical decisions.') }}</p>
+                </div>
+
+                <div style="margin-bottom: 25px; padding: 20px; background: white; border-radius: 8px; border-left: 4px solid #2E7D32;">
+                    <h4 style="color: #2E7D32; margin-bottom: 10px;">{{ t('Do I need internet to use it?') }}</h4>
+                    <p style="color: #666;">{{ t('After initial setup, most features work offline. Weather alerts and chatbot require internet.') }}</p>
+                </div>
+
+                <div style="margin-bottom: 25px; padding: 20px; background: white; border-radius: 8px; border-left: 4px solid #2E7D32;">
+                    <h4 style="color: #2E7D32; margin-bottom: 10px;">{{ t('Can I use images from my phone?') }}</h4>
+                    <p style="color: #666;">{{ t('Yes! Upload JPG or PNG images directly from your phone camera or gallery.') }}</p>
+                </div>
+
+                <div style="margin-bottom: 25px; padding: 20px; background: white; border-radius: 8px; border-left: 4px solid #2E7D32;">
+                    <h4 style="color: #2E7D32; margin-bottom: 10px;">{{ t('How do I report a bug?') }}</h4>
+                    <p style="color: #666;">{{ t('Please use the contact form above or email us at support@agrismart.com') }}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}

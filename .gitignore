@@ -1,0 +1,10 @@
+__pycache__
+*.py[cod]
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+plantvillage dataset/
+dataset/
+*.zip

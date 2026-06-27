@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}About Agri-Smart{% endblock %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 50px 20px;">
+        <div class="container">
+            <h1>{{ t('About Agri-Smart') }}</h1>
+            <p>{{ t('Empowering Indian farmers with AI technology') }}</p>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">{{ t('Our Mission') }}</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>{{ t('Making Smart Farming Accessible') }}</h2>
+                    <p>{{ t("Agri-Smart was built with a simple goal: to help Indian farmers identify and treat plant diseases quickly and accurately using artificial intelligence.") }}</p>
+                    <p>{{ t("We believe that advanced technology shouldn't be expensive or complicated. Every farmer, regardless of their technical background, should have access to tools that improve their harvests.") }}</p>
+                    <p>{{ t('Our platform combines cutting-edge deep learning with practical agricultural knowledge to provide instant, actionable insights for crop disease management.') }}</p>
+                </div>
+                <div class="about-image">
+                    🌱
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why We Built This -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">{{ t('Why Agri-Smart?') }}</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚜</div>
+                    <h3>{{ t('Farmer-Centric Design') }}</h3>
+                    <p>{{ t('Built specifically for Indian farmers with regional languages and offline-first capabilities.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>{{ t('100% Free') }}</h3>
+                    <p>{{ t('No subscription, no hidden costs. We believe smart farming should be accessible to everyone.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>{{ t('Highly Accurate') }}</h3>
+                    <p>{{ t('State-of-the-art deep learning trained on thousands of plant disease images.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>{{ t('Fast & Reliable') }}</h3>
+                    <p>{{ t('Get results in seconds without relying on internet connectivity.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>{{ t('Multi-Language') }}</h3>
+                    <p>{{ t('Available in 5 Indian languages so language is never a barrier.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>{{ t('Community Driven') }}</h3>
+                    <p>{{ t('Built by developers who care about agriculture and rural development.') }}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section style="background: linear-gradient(135deg, #2E7D32 0%, #1b5e20 100%); color: white; padding: 80px 20px; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 36px; margin-bottom: 20px;">Ready to Get Started?</h2>
+            <p style="font-size: 18px; margin-bottom: 30px; color: #A5D6A7;">Join thousands of farmers improving their yields with Agri-Smart</p>
+            <a href="/app" class="btn" style="background: white; color: #2E7D32; padding: 15px 40px; font-size: 18px;">Launch App Now →</a>
+        </div>
+    </section>
+{% endblock %}

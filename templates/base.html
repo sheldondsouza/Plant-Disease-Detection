@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Agri-Smart - Plant Disease Detection{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="navbar-container">
+            <a href="/" class="navbar-brand">
+                <span>🌿</span>
+                <div>
+                    <div>Agri-Smart</div>
+                    <small style="font-size: 10px; color: #A5D6A7;">{{ t('DETECTION') }}</small>
+                </div>
+            </a>
+            <ul class="navbar-nav">
+                <li><a href="/" {% if request.path == '/' %}class="active"{% endif %}>{{ t('Home') }}</a></li>
+                <li><a href="/features" {% if request.path == '/features' %}class="active"{% endif %}>{{ t('Features') }}</a></li>
+                <li><a href="/about" {% if request.path == '/about' %}class="active"{% endif %}>{{ t('About') }}</a></li>
+                <li><a href="/contact" {% if request.path == '/contact' %}class="active"{% endif %}>{{ t('Contact') }}</a></li>
+                <li><a href="/app" style="background: #A5D6A7; color: #1b5e20; padding: 8px 16px; border-radius: 6px;">{{ t('Launch App →') }}</a></li>
+            </ul>
+
+            <!-- Language selector -->
+            <form action="/set_language" method="get" style="margin-left: 16px;">
+                <select name="lang" onchange="this.form.submit()" style="padding:6px;border-radius:6px;border:1px solid #ccc;">
+                    {% for lang in LANGUAGE_MAP %}
+                        <option value="{{ lang }}" {% if session.get('language','English')==lang %}selected{% endif %}>{{ lang }}</option>
+                    {% endfor %}
+                </select>
+            </form>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/features">Features</a>
+                <a href="/about">About</a>
+                <a href="/contact">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Agri-Smart. AI-Powered Plant Disease Detection for Farmers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

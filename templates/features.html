@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+
+{% block title %}Features - Agri-Smart{% endblock %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 50px 20px;">
+        <div class="container">
+            <h1>{{ t('Powerful Features') }}</h1>
+            <p>{{ t('Everything you need for smart crop disease management') }}</p>
+        </div>
+    </section>
+
+    <!-- Features Details -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">{{ t('Core Features') }}</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>{{ t('AI Disease Detection') }}</h3>
+                    <p>{{ t('Upload leaf images and get instant disease identification with confidence scores. Our model recognizes 39+ diseases across 14 crops.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💊</div>
+                    <h3>{{ t('Treatment Recommendations') }}</h3>
+                    <p>{{ t('Get both organic and chemical treatment options for identified diseases, tailored to different farming practices.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌾</div>
+                    <h3>{{ t('Fertilizer Guidance') }}</h3>
+                    <p>{{ t('Receive NPK-based fertilizer recommendations to help your plants recover and thrive after disease treatment.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⛈️</div>
+                    <h3>{{ t('Weather Integration') }}</h3>
+                    <p>{{ t('Real-time weather data with disease risk analysis. Know when your crops are most vulnerable to disease.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>{{ t('AI Chatbot Assistant') }}</h3>
+                    <p>{{ t('Ask agricultural questions and get expert advice from our AI assistant powered by LLMs.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>{{ t('Multi-Language') }}</h3>
+                    <p>{{ t('Available in English, Hindi, Kannada, Tamil, and Telugu to serve Indian farmers better.') }}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Top Predictions</h3>
+                    <p>See top 3 disease predictions with confidence scores for verification and comparison.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📥</div>
+                    <h3>Download Reports</h3>
+                    <p>Generate and download detailed diagnosis reports for your records and sharing with experts.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Instant Results</h3>
+                    <p>Get predictions in seconds with optimized model inference and caching.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Details -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">{{ t('Technology Behind Agri-Smart') }}</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>{{ t('Advanced AI Technology') }}</h2>
+                    <p><strong>{{ t('Model Architecture:') }}</strong> {{ t('EfficientNet-based deep learning model trained on PlantVillage dataset') }}</p>
+                    <p><strong>{{ t('Accuracy:') }}</strong> {{ t('95%+ accuracy on test dataset with 39 disease classes') }}</p>
+                    <p><strong>{{ t('Performance:') }}</strong> {{ t('Predictions in under 2 seconds per image') }}</p>
+                    <p><strong>{{ t('Languages:') }}</strong> {{ t('Neural machine translation powered by Google Translate API') }}</p>
+                    <p><strong>{{ t('Weather Data:') }}</strong> {{ t('Integration with Open Weather Map API') }}</p>
+                    <p><strong>{{ t('AI Assistant:') }}</strong> {{ t('Ollama LLM integration for agricultural expertise') }}</p>
+                </div>
+                <div class="about-image">
+                    ⚙️
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Metrics -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">{{ t('Quality Metrics') }}</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px;">
+                <div style="text-align: center; padding: 30px; background: #e8f5e9; border-radius: 12px;">
+                    <div style="font-size: 36px; color: #2E7D32; font-weight: 700; margin-bottom: 10px;">95%+</div>
+                    <p style="color: #666; font-size: 16px;">{{ t('Model Accuracy') }}</p>
+                </div>
+                <div style="text-align: center; padding: 30px; background: #e8f5e9; border-radius: 12px;">
+                    <div style="font-size: 36px; color: #2E7D32; font-weight: 700; margin-bottom: 10px;">39</div>
+                    <p style="color: #666; font-size: 16px;">{{ t('Diseases Detected') }}</p>
+                </div>
+                <div style="text-align: center; padding: 30px; background: #e8f5e9; border-radius: 12px;">
+                    <div style="font-size: 36px; color: #2E7D32; font-weight: 700; margin-bottom: 10px;">14</div>
+                    <p style="color: #666; font-size: 16px;">{{ t('Crop Types') }}</p>
+                </div>
+                <div style="text-align: center; padding: 30px; background: #e8f5e9; border-radius: 12px;">
+                    <div style="font-size: 36px; color: #2E7D32; font-weight: 700; margin-bottom: 10px;">5</div>
+                    <p style="color: #666; font-size: 16px;">{{ t('Languages') }}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
