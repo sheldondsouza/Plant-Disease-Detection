@@ -15,11 +15,13 @@ from chatbot import get_chatbot_response
 
 app = Flask(__name__)
 
+from model_utils import load_model_with_quantization
+
 # --- Load Model ---
 MODEL_PATH = "./final_plant_disease_model.keras/"
 model = None
 if os.path.exists(MODEL_PATH):
-    model = tf.keras.models.load_model(MODEL_PATH, compile=False)
+    model = load_model_with_quantization(MODEL_PATH, compile=False)
 else:
     print(f"Warning: Model not found at {MODEL_PATH}")
 

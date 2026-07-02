@@ -1,6 +1,7 @@
 streamlit
 tensorflow
 numpy
+pandas
 pillow
 deep-translator
 requests

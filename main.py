@@ -5,8 +5,10 @@ from tensorflow.keras.applications.efficientnet import preprocess_input
 from PIL import Image
 from disease_info import disease_data
 
+from model_utils import load_model_with_quantization
+
 # Load model
-model = tf.keras.models.load_model(
+model = load_model_with_quantization(
     "./final_plant_disease_model.keras/",
     compile=False
 )

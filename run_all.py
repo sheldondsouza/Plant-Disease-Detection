@@ -56,7 +56,7 @@ def main():
     print("   → http://localhost:5000")
     print()
     print("🔍 Streamlit Detection App:")
-    print("   → http://localhost:8501")
+    print("   → http://localhost:8502")
     print()
     print("Press Ctrl+C to stop both applications")
     print()

@@ -6,6 +6,7 @@ from tensorflow.keras.applications.efficientnet import preprocess_input
 from PIL import Image
 import os
 
+from model_utils import load_model_with_quantization
 from disease_info import disease_data
 from fertilizer_info import get_fertilizer_info
 from weather_alert import get_weather_data, predict_disease_risk
@@ -356,11 +357,13 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # --- Load Model (Cached) ---
+from model_utils import load_model_with_quantization
+
 @st.cache_resource
 def load_disease_model():
     model_path = "./final_plant_disease_model.keras/"
     if os.path.exists(model_path):
-        return tf.keras.models.load_model(model_path, compile=False)
+        return load_model_with_quantization(model_path, compile=False)
     else:
         st.error(f"Model not found at {model_path}. Please ensure it exists.")
         return None
